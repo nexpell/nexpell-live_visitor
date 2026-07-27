@@ -17,7 +17,7 @@
     justify-content: space-between;
     align-items: center;
     padding: 0.5rem 1rem;
-    border-bottom: 1px solid #dee2e6;
+    border-bottom: 1px solid var(--nx-component-border, var(--nx-color-card-border, var(--bs-border-color)));
 }
 
 .visitor-left {
@@ -35,7 +35,7 @@
     flex: 1 1 20%;
     text-align: right;
     font-size: 0.85rem;
-    color: #6c757d;
+    color: var(--nx-color-muted, var(--bs-secondary-color, #6c757d));
 }
 
 .visitor-flag,
@@ -46,8 +46,8 @@
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
-    border: 1px solid #ccc;
-    border-radius: 3px;
+    border: 1px solid var(--nx-component-border, var(--nx-color-card-border, var(--bs-border-color)));
+    border-radius: var(--nx-theme-radius-sm, var(--bs-border-radius-sm, .25rem));
     overflow: hidden;
 }
 
